@@ -16,6 +16,8 @@ Team project developed for Smart India Hackathon'26.<br>
 ### ⭐ Mini Project'26 [Sem 3] <br>SafarShield - Smart Tourist Safety Monitoring and Incident Response System
 *currently under development* ⌛
 
+[Project's Link] 🔗 (https://github.com/whoGauri/SafarShield)
+
 ☑️ Dataset collection, analysis and normalization — Google Forms, Google Sheets<br>
 ☑️ Database: MySQL<br>
 ⬜ Frontend development {HTML, CSS, JavaScript}<br>
